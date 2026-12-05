@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 # Membaca data hasil perbaikan tipe data
